@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#081329"><meta name="description" content="Build your empire among the worlds.">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/src/style.css">
+<title>GEM EMPIRE: RISE OF WORLDS</title>
+</head>
+<body>
+<div id="game"></div>
+<div class="topbar">
+ <div class="brand"><span class="brand-gem">◆</span><div><b>GEM EMPIRE</b><small>RISE OF WORLDS</small></div></div>
+ <div class="resources"><span>🪙 <b id="gold">500</b></span><span>💎 <b id="crystals">50</b></span><span>⚡ <b id="energy">20/20</b></span></div>
+ <button id="lang" class="icon-btn">عربي</button>
+</div>
+<main class="hud">
+ <section class="left-panel glass">
+  <div class="eyebrow" data-i18n="realm">YOUR REALM</div><h1 id="worldName">Emerald Haven</h1>
+  <div class="level-line"><span data-i18n="lordLevel">LORD LEVEL</span><b id="playerLevel">1</b></div>
+  <div class="xp"><i id="xpBar"></i></div>
+  <div class="stats"><div><small data-i18n="islandLevel">ISLAND LEVEL</small><b id="islandLevel">1</b></div><div><small data-i18n="power">EMPIRE POWER</small><b id="power">120</b></div></div>
+  <button id="upgrade" class="primary">⬆ <span data-i18n="upgrade">UPGRADE ISLAND</span> <small id="upgradeCost">200 🪙</small></button>
+  <button id="worlds" class="secondary">🌌 <span data-i18n="worlds">EXPLORE WORLDS</span></button>
+ </section>
+ <section class="right-panel glass">
+  <div class="panel-head"><div><div class="eyebrow" data-i18n="forge">THE GEM FORGE</div><h2 data-i18n="mergeGems">Merge Gems</h2></div><span class="pill">3D</span></div>
+  <p data-i18n="mergeHelp">Select two gems of the same tier to fuse them into a stronger gem.</p>
+  <div id="gemGrid" class="gem-grid"></div>
+  <div class="forge-actions"><button id="spawn" class="primary">＋ <span data-i18n="spawn">SPAWN GEM</span> <small>⚡ 1</small></button><button id="sell" class="secondary">🪙 <span data-i18n="sell">SELL SELECTED</span></button></div>
+  <div id="toast" class="toast" aria-live="polite"></div>
+ </section>
+ <section class="bottom-panel glass">
+  <div class="bottom-head"><div><div class="eyebrow" data-i18n="heroes">HEROES</div><h2 data-i18n="champions">Your Champions</h2></div><button id="heroUnlock" class="secondary">＋ <span data-i18n="unlockHero">UNLOCK HERO</span></button></div>
+  <div id="heroList" class="hero-list"></div>
+ </section>
+ <section class="quest glass"><div class="eyebrow" data-i18n="dailyQuest">DAILY QUEST</div><b id="questText">Forge a Tier 3 gem</b><div class="quest-progress"><i id="questBar"></i></div><small id="questProgress">0 / 1</small><button id="claim" class="claim">CLAIM 100 🪙</button></section>
+</main>
+<div class="hint" data-i18n="dragHint">Drag to rotate the realm • Scroll to zoom</div>
+<script type="module" src="/src/main.js"></script><script type="module" src="/src/sw-register.js"></script>
+</body></html>

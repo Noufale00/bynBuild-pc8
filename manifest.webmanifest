@@ -1,9 +1,0 @@
-{
-  "name": "GEM EMPIRE: RISE OF WORLDS",
-  "short_name": "GEM EMPIRE",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#0b1020",
-  "theme_color": "#10152a",
-  "icons": []
-}

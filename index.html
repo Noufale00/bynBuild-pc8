@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10152a"><meta name="description" content="Build islands, merge magical gems and lead heroes in Gem Empire.">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="stylesheet" href="./style.css">
+<title>GEM EMPIRE: RISE OF WORLDS</title>
+</head><body>
+<div class="app-shell">
+<header class="topbar">
+  <div class="brand"><div class="brand-icon">💎</div><div><b>GEM EMPIRE</b><small>RISE OF WORLDS</small></div></div>
+  <div class="resources"><span>⚡ <b id="energy">20/20</b></span><span>🪙 <b id="gold">250</b></span><span>💠 <b id="crystals">30</b></span></div>
+  <button class="lang" id="langBtn">عربي</button>
+</header>
+<main>
+<section class="hero-banner">
+  <div><p class="eyebrow" data-i18n="chapter">CHAPTER 1 · THE FLOATING KINGDOM</p><h1 data-i18n="title">A WORLD WAITING TO RISE</h1>
+  <p data-i18n="subtitle">Merge ancient gems. Restore lost islands. Build your empire.</p>
+  <div class="banner-actions"><button class="primary" id="dailyBtn" data-i18n="daily">Claim daily gift</button><span id="dailyStatus" class="muted"></span></div></div>
+  <div class="island-art"><div class="sun"></div><div class="island island-back"></div><div class="island island-front"><span>🏰</span></div><div class="float-gem">💎</div></div>
+</section>
+<nav class="tabs">
+<button class="tab active" data-tab="kingdom">🏝️ <span data-i18n="kingdom">Kingdom</span></button>
+<button class="tab" data-tab="heroes">🛡️ <span data-i18n="heroes">Heroes</span></button>
+<button class="tab" data-tab="quests">📜 <span data-i18n="quests">Quests</span></button>
+<button class="tab" data-tab="expedition">🧭 <span data-i18n="expedition">Expedition</span></button>
+</nav>
+<section id="kingdom" class="panel active">
+ <div class="section-head"><div><p class="eyebrow" data-i18n="mergeBoard">MAGIC WORKSHOP</p><h2 data-i18n="mergeGems">Merge your gems</h2></div><div class="level-pill">⭐ <span data-i18n="islandLevel">Island level</span> <b id="islandLevel">1</b></div></div>
+ <div class="game-layout">
+  <div class="board-wrap"><div class="board-top"><span data-i18n="boardHint">Tap an empty tile to summon a gem</span><button class="small" id="summon">＋ <span data-i18n="summon">Summon</span> · 10 🪙</button></div><div id="board" class="board" aria-label="Gem merge board"></div>
+  <div class="legend"><span>🔹 L1</span><span>🔷 L2</span><span>💎 L3</span><span>💠 L4</span><span>👑 L5+</span></div></div>
+  <aside class="side-card"><h3 data-i18n="islandGrowth">Island growth</h3><div class="island-mini">🌴 🏛️ 🌲</div><p data-i18n="growthText">Upgrade your island to earn more gold from every merge.</p><div class="stat-line"><span data-i18n="income">Merge income</span><b id="income">+5 gold</b></div><button class="primary full" id="upgrade">Upgrade · 120 🪙</button><hr><h3 data-i18n="strategyTip">Strategist's tip</h3><p class="tip" data-i18n="tipText">Plan your merges near the corners to keep the center clear for new gems.</p></aside>
+ </div>
+</section>
+<section id="heroes" class="panel">
+ <div class="section-head"><div><p class="eyebrow">YOUR COMPANIONS</p><h2 data-i18n="heroRoster">Hero roster</h2></div><span class="level-pill" id="heroCount">1 / 4</span></div>
+ <div id="heroGrid" class="hero-grid"></div>
+ <p class="muted" data-i18n="heroNote">Heroes boost expedition rewards. Collect fragments from quests and journeys.</p>
+</section>
+<section id="quests" class="panel">
+ <div class="section-head"><div><p class="eyebrow">DAILY OBJECTIVES</p><h2 data-i18n="questBoard">Quest board</h2></div><span class="level-pill">🔄 <span data-i18n="resets">Resets daily</span></span></div>
+ <div id="questList" class="quest-list"></div>
+</section>
+<section id="expedition" class="panel">
+ <div class="section-head"><div><p class="eyebrow">BEYOND THE CLOUDS</p><h2 data-i18n="journeys">Island expeditions</h2></div><span class="level-pill">⏳ <span data-i18n="riskReward">Risk & reward</span></span></div>
+ <div class="expedition-card"><div class="exp-art">🌋</div><div class="exp-info"><h3 data-i18n="emberIsle">Ember Isle</h3><p data-i18n="emberDesc">A volcanic island rich in ancient gold. Send a hero to explore it.</p><div class="stat-line"><span data-i18n="duration">Duration</span><b>30 sec</b></div><div class="stat-line"><span data-i18n="reward">Possible reward</span><b>80–140 🪙 + fragment</b></div><button id="expeditionBtn" class="primary">Start expedition · 5 ⚡</button><p id="expStatus" class="muted"></p></div></div>
+</section>
+</main>
+<footer>GEM EMPIRE <span>·</span> <span data-i18n="footer">Small kingdom. Endless skies.</span><button id="reset" class="reset">Reset save</button></footer>
+</div><div id="toast" class="toast" role="status"></div>
+<script src="./src/game.js"></script>
+</body></html>
